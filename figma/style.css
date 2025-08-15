@@ -1,0 +1,464 @@
+* {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+}
+
+header {
+  display: flex;
+  background-color: #0b0e12;
+  height: 128px;
+  justify-content: space-between;
+}
+
+#logo {
+  width: 117px;
+  height: 32px;
+  margin-left: 130px;
+  margin-top: 48px;
+  margin-bottom: 48px;
+}
+
+#navbar {
+  margin-top: 50px;
+}
+
+#navbar a {
+  margin: 24px;
+  color: #ffffff;
+  font-size: 18px;
+  text-decoration: none;
+}
+
+.btn {
+  margin-right: 130px;
+  margin-top: 40px;
+  margin-bottom: 40px;
+  background-color: #335dd2;
+  color: #ffffff;
+  border-radius: 8px;
+  padding: 12px 16px;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.welcome {
+  background-color: #0b0e12;
+  color: #ffffff;
+  display: flex;
+  height: 640px;
+}
+
+#id1 {
+  height: 368px;
+  width: 380px;
+  margin-top: 136px;
+  margin-bottom: 136px;
+  margin-left: 130px;
+  padding-left: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+  font-size: x-large;
+}
+
+#id1 h2 {
+  font-weight: 800;
+  margin-bottom: 40px;
+}
+
+#id1 p {
+  font-weight: 400;
+  margin-bottom: 40px;
+  font-size: 22px;
+}
+#id1 button {
+  background-color: #335dd2;
+  width: 170px;
+  margin-left: 0;
+  margin-bottom: 0;
+  margin-right: 280px;
+  padding: 16px 20px;
+  border: none;
+  border-radius: 8px;
+}
+
+#id2 {
+  background-color: #0e151b;
+  margin-top: 96px;
+  margin-bottom: 96px;
+  margin-left: 450px;
+  height: 488px;
+  width: 490px;
+  border-radius: 24px;
+}
+#id2 h4 {
+  font-size: 40px;
+  text-align: center;
+  margin-top: 40px;
+  margin-bottom: 32px;
+}
+
+.welcome1 {
+  width: 400px;
+  height: 56px;
+  background-color: #18222f;
+  border-radius: 10px;
+  font-size: 16px;
+  border: none;
+  margin-left: 22px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+section div button {
+  background-color: #335dd2;
+  border: none;
+  border-radius: 12px;
+  width: 430px;
+  height: 56px;
+  margin-left: 22px;
+  margin-bottom: 16px;
+  font-size: 16px;
+  color: #ffffff;
+}
+
+.welcome1 p {
+  font-size: 14px;
+  text-align: center;
+  margin: 24px;
+}
+
+#id3 {
+  margin-left: 160px;
+}
+
+#id4 {
+  margin-left: 120px;
+  margin-top: 24px;
+}
+
+#id4 a {
+  color: #335dd2;
+  text-decoration: none;
+}
+
+.partners {
+  height: 264px;
+  background-color: #0b0e12;
+  padding: 130px;
+}
+
+#id5 {
+  color: #335dd2;
+  font-weight: 700px;
+  font-size: 22px;
+  text-align: center;
+  font-size: bold;
+  margin-bottom: 32px;
+}
+
+#id6 {
+  height: 40px;
+  display: flex;
+}
+.partners p img {
+  margin: 30px;
+  width: 125px;
+  height: 40px;
+}
+
+.aboutus {
+  background-color: #0b0e12;
+  color: #ffffff;
+  height: 552px;
+  display: flex;
+}
+
+#id7 {
+  height: 324px;
+  margin-left: 130px;
+  margin-top: 114px;
+}
+#id7 h5 {
+  margin-bottom: 12px;
+  color: #335dd2;
+  font-weight: 600px;
+  font-size: 18px;
+}
+
+#id7 h2 {
+  margin-bottom: 24px;
+  font-weight: 700px;
+  font-size: 48px;
+}
+
+#id9 {
+  margin-bottom: 16px;
+  font-weight: 400px;
+  font-size: 18px;
+}
+
+#id10 {
+  margin-bottom: 0px;
+  font-weight: 400px;
+  font-size: 18px;
+}
+
+#id8 img {
+  height: 392px;
+  margin-right: 0px;
+  margin-top: 80px;
+  margin-left: 20px;
+}
+
+.cryptocurrencies {
+  height: 816px;
+  background-color: #0b0e12;
+  color: #ffffff;
+  padding-left: 90px;
+  padding-right: 90px;
+  padding-top: 78px;
+  padding-bottom: 78px;
+}
+
+.cryptocurrencies div h5 {
+  color: #335dd2;
+  font-weight: 600px;
+  font-size: 18px;
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.cryptocurrencies div h2 {
+  height: 64px;
+  font-weight: 600px;
+  font-size: 56px;
+  margin-bottom: 48px;
+  text-align: center;
+}
+
+.table {
+  height: 500px;
+  width: 950px;
+  margin-left: 230px;
+  margin-right: 230px;
+  background-color: #18222f;
+  padding-top: 0px;
+  margin-bottom: 80px;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+tr {
+  height: 83px;
+  padding-top: 24px;
+  padding-bottom: 24px;
+}
+
+.headings {
+  font-weight: 500px;
+  font-size: 12px;
+  padding: 2px;
+  text-align: left;
+}
+
+.images {
+  width: 40px;
+  height: 40px;
+  margin-top: 24px;
+}
+
+.names {
+  display: flex;
+}
+
+td div p {
+  margin-left: 12px;
+  font-weight: 500px;
+  font-size: 14px;
+}
+
+.prices {
+  padding: 2px;
+  font-weight: 600px;
+  font-size: 14px;
+}
+
+.prices img {
+  width: 16px;
+  height: 16px;
+}
+
+.prices p b {
+  color: #ea3943;
+  font-weight: 500px;
+  font-size: 12px;
+}
+
+.graphs {
+  width: 84px;
+  height: 24px;
+}
+
+.registration {
+  height: 480px;
+  background-color: #0b0e12;
+  color: #ffffff;
+  padding-top: 30px;
+  padding-bottom: 30px;
+  padding-left: 380px;
+}
+
+.registration div {
+  width: 780px;
+  height: 320px;
+  align-items: center;
+}
+
+.registration div button {
+  background-color: #335dd2;
+  border: none;
+  width: 200px;
+  height: 64px;
+  font-weight: 600px;
+  font-size: 18px;
+  color: #ffffff;
+  margin-left: 290px;
+  margin-right: 290px;
+  border-radius: 8px;
+}
+
+.registration div h2 {
+  font-weight: 700px;
+  font-size: 56px;
+  text-align: center;
+  margin-bottom: 40px;
+  height: 112px;
+}
+
+.registration div p {
+  font-weight: 400px;
+  font-size: 22px;
+  text-align: center;
+  margin-bottom: 40px;
+  height: 64px;
+  color: #e2e6e7;
+}
+
+.contact {
+  height: 424px;
+  display: flex;
+  background-color: #0b0e12;
+  color: #ffffff;
+}
+
+#id11 {
+  padding-left: 226px;
+}
+
+.contact div img {
+  width: 117px;
+  height: 32px;
+  margin-top: 64px;
+  margin-bottom: 32px;
+}
+
+.contact div p {
+  font-weight: 400px;
+  font-size: 16px;
+  margin-bottom: 16px;
+  width: 400px;
+  color: #a7b5c3;
+}
+
+#id12 {
+  margin-top: 64px;
+  margin-right: 20px;
+  margin-bottom: 156px;
+  margin-left: 272px;
+}
+
+.contact div h5 {
+  font-weight: 600px;
+  font-size: 20px;
+}
+
+.contact div pre {
+  font-weight: 400px;
+  font-size: 16px;
+  color: #a7b5c3;
+  margin-top: 24px;
+}
+
+#id13 {
+  margin-top: 64px;
+  margin-right: 226px;
+}
+
+@media (max-width: 1400px) {
+  header {
+    display: flex;
+    flex-direction: row;
+    background-color: #0b0e12;
+    height: 128px;
+    justify-content: space-between;
+  }
+
+  .divv {
+    margin-left: 50px;
+  }
+
+  #navbar {
+    margin-left: 20px;
+    display: flex;
+  }
+
+  .btn {
+    margin-right: 5px;
+  }
+
+  header div a {
+    flex-direction: column;
+    text-align: center;
+  }
+  body {
+    background-color: #0b0e12;
+  }
+
+  #id8 {
+    margin-right: 0px;
+  }
+  .welcome {
+    height: 800px;
+    display: flex;
+    flex-direction: row;
+    border: none;
+    padding: 10px;
+  }
+  .partners {
+    display: flex;
+    flex-direction: row;
+  }
+
+  .aboutus {
+    display: flex;
+    flex-direction: row;
+    height: 552px;
+  }
+
+  #id7 {
+    margin-left: 10px;
+
+    margin-top: 20px;
+  }
+
+  #id8 {
+    margin-right: 0px;
+  }
+  #id9,
+  #id10 {
+    font-size: 12px;
+  }
+}
